@@ -25,10 +25,15 @@
       <h1>Contact</h1>
       <p class="subtitle">Send a note anytime. You can also reach me on GitHub.</p>
 
-      <form action="mailto:melvinnetia@gmail.com" method="post" enctype="text/plain">
+      <form action="https://formsubmit.co/melvinnetia@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from your portfolio site" />
         <p class="field">
           <label for="name">Name</label>
           <input id="name" name="name" type="text" required />
+        </p>
+        <p class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
         </p>
         <p class="field">
           <label for="message">Message</label>
