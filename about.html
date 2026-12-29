@@ -1,54 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Melvin Atemba</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page">
+  <header>
     <nav>
-      <a class="brand" href="index.html">Melvin Netia</a>
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a class="active" href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </div>
+      <a href="index.html" class="logo">Melvin Atemba</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <section class="section">
-      <h1>About Me</h1>
-      <p class="subtitle">
-        Based in Nairobi. I enjoy steady progress, thoughtful layouts, and sharing work that feels
-        human rather than overcomplicated.
-      </p>
-
-      <div class="cards">
-        <article class="card">
-          <h3>What I Value</h3>
-          <p>Patience, honesty, neatness, and finishing one small piece at a time.</p>
-        </article>
-        <article class="card">
-          <h3>Currently Exploring</h3>
-          <p>Better page structure, clearer headings, and timeless color pairings.</p>
-        </article>
+  <main>
+    <section class="hero">
+      <figure>
+        <img src="images/profile.png" alt="Melvin Atemba headshot">
+        <figcaption>Melvin Atemba &mdash; Based in Kenya</figcaption>
+      </figure>
+      <div class="hero-text">
+        <h1>About Me</h1>
+        <p>
+          I am Melvin Atemba, a technology and digital operations professional
+          focused on project leadership, remote team coordination, and reliable data work.
+        </p>
+        <p>
+          My background connects people, processes, and technology so international
+          teams can work smoothly and deliver consistent results.
+        </p>
       </div>
     </section>
 
-    <footer>
-      <div>Made with HTML &amp; CSS &middot; Melvin Netia</div>
-      <div>
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+    <section class="grid">
+      <div class="card">
+        <h3>Leadership &amp; Remote Operations</h3>
+        <p>I organize workflows, clarify priorities, and support remote teams to meet deadlines.</p>
       </div>
-    </footer>
-  </div>
+      <div class="card">
+        <h3>AI Data &amp; Evaluation</h3>
+        <p>I review, annotate, and evaluate data outputs to maintain high quality and accuracy.</p>
+      </div>
+      <div class="card">
+        <h3>Data Mapping &amp; Validation</h3>
+        <p>I structure and verify datasets so records stay clean, consistent, and ready to use.</p>
+      </div>
+      <div class="card">
+        <h3>AI Audio Transcription</h3>
+        <p>I transcribe and edit audio recordings with careful attention to clarity and formatting.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Skills &amp; Tools</h2>
+      <p><strong>Core Skills:</strong> Project Coordination, Team Communication, Quality Assurance, Digital Research, Process Improvement.</p>
+      <p><strong>Tools:</strong> Spreadsheets, Docs, Collaboration Boards, Search Tools, Transcription Editors, HTML5 &amp; CSS3.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Melvin Atemba | <a href="https://www.linkedin.com/in/melvin-atemba/">LinkedIn</a> | <a href="contact.html">Contact</a></p>
+  </footer>
 </body>
 </html>

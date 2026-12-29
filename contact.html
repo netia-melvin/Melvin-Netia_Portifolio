@@ -1,57 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Melvin Atemba</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="page">
+  <header>
     <nav>
-      <a class="brand" href="index.html">Melvin Netia</a>
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="about.html">About</a>
-        <a class="active" href="contact.html">Contact</a>
-      </div>
+      <a href="index.html" class="logo">Melvin Atemba</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <section class="section">
-      <h1>Contact</h1>
-      <p class="subtitle">Send a note anytime. You can also reach me on GitHub.</p>
+  <main>
+    <h2>Contact Me</h2>
+    <p style="margin-bottom: 20px;">
+      Let us connect for remote opportunities, project coordination, or consulting work.
+    </p>
 
-      <form action="https://formsubmit.co/melvinnetia@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="New message from your portfolio site" />
-        <p class="field">
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" required />
-        </p>
-        <p class="field">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required />
-        </p>
-        <p class="field">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-        </p>
-        <button class="button" type="submit">Send Message</button>
-      </form>
-    </section>
-
-    <footer>
-      <div>Made with HTML &amp; CSS &middot; Melvin Netia</div>
-      <div>
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+    <div class="grid">
+      <div class="card">
+        <h3>Direct Details</h3>
+        <p><strong>Email:</strong> melvinnetia@gmail.com</p>
+        <p><strong>Location:</strong> Kenya (Available for remote work worldwide)</p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/melvin-atemba/">melvin-atemba</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/yourusername">github.com/yourusername</a></p>
       </div>
-    </footer>
-  </div>
+
+      <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Your email" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message here" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Melvin Atemba | <a href="https://www.linkedin.com/in/melvin-atemba/">LinkedIn</a> | <a href="contact.html">Contact</a></p>
+  </footer>
 </body>
 </html>
